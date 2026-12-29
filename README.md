@@ -4,7 +4,13 @@
 
 **[下载 Windows x64 免安装版](https://github.com/hanggarry049-sys/DropBridge/releases/download/v2.8.0/DropBridge2-v2.8.0-win-x64.zip)** · [v2.8.0 更新说明](https://github.com/hanggarry049-sys/DropBridge/releases/tag/v2.8.0) · [使用与构建](DropBridge2/DropBridge2-2.8.0.md)
 
-<p><img src="DropBridge2/docs/preview-2.8.0.png" width="360" alt="DropBridge2 示例布局，大小不同的文件夹气泡挤在屏幕一角"></p>
+<p align="center">
+  <img src="DropBridge2/docs/DropBridge2-preview.webp" width="800" alt="DropBridge2 操作动画。把文件夹拖进桌面一角，双击气泡打开，常用的气泡会逐渐长大。">
+</p>
+
+**下载宣传片**（27.5 秒，1080p）　[中文横屏](https://github.com/hanggarry049-sys/DropBridge/releases/download/v2.8.0/Promo-DropBridge2-ZH-16x9.mp4) · [中文竖屏](https://github.com/hanggarry049-sys/DropBridge/releases/download/v2.8.0/Promo-DropBridge2-ZH-9x16.mp4) · [English](https://github.com/hanggarry049-sys/DropBridge/releases/download/v2.8.0/Promo-DropBridge2-EN-16x9.mp4)
+
+动画使用示例文件夹，压缩了时间来展示气泡的变化。[查看程序实际渲染效果](DropBridge2/docs/preview-2.8.0.png)
 
 ## 开始使用
 
