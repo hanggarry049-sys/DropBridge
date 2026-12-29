@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <!-- 托盘图标用 WinForms 的 NotifyIcon：WPF 没有原生的，装一个 NuGet 不值得 -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>DropBridge2</AssemblyName>
+    <RootNamespace>DropBridge2</RootNamespace>
+    <Version>2.8.0</Version>
+    <!-- WPF 在创建第一个 HWND 前由 manifest 声明 PerMonitorV2。WinForms 只用于托盘。 -->
+    <NoWarn>$(NoWarn);WFAC010</NoWarn>
+    <Product>DropBridge2</Product>
+    <Company>青葫芦</Company>
+    <ApplicationIcon>Resources\app.ico</ApplicationIcon>
+    <!-- 裁剪/单文件先不开：WPF 对 PublishTrimmed 支持不好，第一版以能跑为先 -->
+    <SatelliteResourceLanguages>zh-Hans;en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- UseWindowsForms 会把 System.Drawing / System.Windows.Forms 塞进全局 using，
+         于是 Brush / Color / Image / Path / DragEventArgs 全部二义。这里摘掉，
+         需要的地方（托盘）显式 using。 -->
+    <Using Remove="System.Drawing" />
+    <Using Remove="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DropBridge2.Core\DropBridge2.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\app.ico" />
+  </ItemGroup>
+
+</Project>

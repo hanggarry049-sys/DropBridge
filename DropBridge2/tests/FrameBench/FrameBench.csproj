@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseWPF>true</UseWPF>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/DropBridge2.Core/DropBridge2.Core.csproj" />
+    <Compile Include="../../src/DropBridge2/Rendering/*.cs;../../src/DropBridge2/Interop/NativeMethods.cs;../../src/DropBridge2/Interop/ShellIcon.cs"/>
+  </ItemGroup>
+</Project>
